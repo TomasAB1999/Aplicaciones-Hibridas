@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Teclado dos",
+    "description": "Teclado Mecánico",
+    "price": 25000,
+    "stock": 25,
+    "id": "a7ed630f-2103-4285-97be-ce5ca6d5c6a5"
+  },
+  {
+    "name": "Mouse",
+    "description": "Mouse",
+    "price": 15000,
+    "stock": 20,
+    "id": "c0a87749-44d0-4b76-a83f-80cb7be53fa3"
+  }
+]
